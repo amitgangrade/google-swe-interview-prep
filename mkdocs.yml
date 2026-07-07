@@ -1,0 +1,103 @@
+site_name: Google Senior SWE (L5) Interview Prep
+site_description: A complete, self-contained curriculum for Google's Senior Software Engineer interviews — coding (Python), system design, and behavioral.
+site_url: https://amitgangrade.github.io/google-swe-interview-prep/
+site_author: amitgangrade
+
+repo_url: https://github.com/amitgangrade/google-swe-interview-prep
+repo_name: amitgangrade/google-swe-interview-prep
+edit_uri: edit/main/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tracking
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.smartsymbols
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/amitgangrade/google-swe-interview-prep
+
+nav:
+  - Home: README.md
+  - Study Plans & Diagnostic: 00-study-plans.md
+  - "Part 1 — Foundations":
+      - "01 · Interview Process & Strategy": part-1-foundations/01-interview-process-and-strategy.md
+      - "02 · Python Interview Toolkit": part-1-foundations/02-python-interview-toolkit.md
+      - "03 · Complexity Analysis": part-1-foundations/03-complexity-analysis.md
+  - "Part 2 — Coding":
+      - "04 · Arrays, Strings & Hashing": part-2-coding/04-arrays-strings-hashing.md
+      - "05 · Two Pointers & Sliding Window": part-2-coding/05-two-pointers-and-sliding-window.md
+      - "06 · Binary Search": part-2-coding/06-binary-search.md
+      - "07 · Linked Lists": part-2-coding/07-linked-lists.md
+      - "08 · Stacks & Queues": part-2-coding/08-stacks-and-queues.md
+      - "09 · Trees & BSTs": part-2-coding/09-trees-and-bsts.md
+      - "10 · Heaps & Priority Queues": part-2-coding/10-heaps-and-priority-queues.md
+      - "11 · Backtracking": part-2-coding/11-backtracking.md
+      - "12 · Tries": part-2-coding/12-tries.md
+      - "13 · Graphs": part-2-coding/13-graphs.md
+      - "14 · Dynamic Programming": part-2-coding/14-dynamic-programming.md
+      - "15 · Greedy & Intervals": part-2-coding/15-greedy-and-intervals.md
+      - "16 · Math & Bit Manipulation": part-2-coding/16-math-and-bit-manipulation.md
+      - "17 · Advanced & Design Problems": part-2-coding/17-advanced-topics-and-design-problems.md
+  - "Part 3 — System Design":
+      - "18 · Distributed Systems Fundamentals": part-3-system-design/18-distributed-systems-fundamentals.md
+      - "19 · System Design Building Blocks": part-3-system-design/19-system-design-building-blocks.md
+      - "20 · The Design Interview Framework": part-3-system-design/20-design-interview-framework.md
+      - "21 · Case Studies: Core": part-3-system-design/21-case-studies-core.md
+      - "22 · Case Studies: Advanced": part-3-system-design/22-case-studies-advanced.md
+  - "Part 4 — Behavioral":
+      - "23 · Googleyness & Leadership": part-4-behavioral/23-googleyness-and-leadership.md
+  - "Part 5 — Practice":
+      - "24 · Problem Lists & Practice Protocol": part-5-practice/24-problem-lists-and-practice-protocol.md
+      - "25 · Mock Interviews & Final Prep": part-5-practice/25-mock-interviews-and-final-prep.md
